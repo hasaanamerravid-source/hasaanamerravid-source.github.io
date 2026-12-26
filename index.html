@@ -1,90 +1,226 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Profile</title>
-    <style>
-        body {
-            max-width: 650px;
-            margin: 50px auto;
-            padding: 0 20px;
-            background-color: lightgreen;
-            color: #223;
-            font-family: system-ui, -apple-system, sans-serif, monospace;
-            line-height: 1.5;
-        }
-        h1 {
-            font-family: "Courier New", monospace;
-            color: #1b4332;
-            border-bottom: 2px solid #1b4332;
-            padding-bottom: 6px;
-            margin-top: 40px;
-        }
-        h2, h3 {
-            color: #2d6a4f;
-            margin-top: 28px;
-            margin-bottom: 8px;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 12px;
-        }
-        th, td {
-            text-align: left;
-            padding: 10px 4px;
-            border-bottom: 1px solid #ccc;
-        }
-        th {
-            color: #1b4332;
-            border-bottom: 2px solid #222;
-        }
-        h1 {
-  color: darkgreen;
-  font-family: sans-serif;
-  text-shadow: 
-    0 0 5px lighgreen,
-    0 0 10px #ffffff,
-    0 0 20px lightgreen,
-    0 0 40px #00ffff;
-}
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hasaan Amer</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: skyblue;
+      color: #111;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Each white box on the page */
+    section {
+      background: white;
+      border: 2px solid #111;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: cursive;
+      font-size: 40px;
+      font-style: oblique
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 20px;
+      text-align: center;
+      text-decoration: underline;
+    }
+
+    h3 { font-size: 15px; }
+
+    .center { text-align: center; }
+
+    /* Buttons and links that look like buttons */
+    button, .btn {
+      display: inline-block;
+      margin: 4px;
+      padding: 8px 14px;
+      background: skyblue;
+      color: #111;
+      border: 2px solid #111;
+      font: inherit;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    button:hover, .btn:hover, button.active {
+      background: #9ad8f0;
+    }
+
+    /* Project cards sit side by side and wrap on small screens */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .card {
+      border: 2px solid #111;
+      padding: 14px;
+    }
+
+    .card h3 { margin: 0; }
+    .card p { margin: 6px 0 0; }
+
+    /* Needed so filtered cards actually disappear */
+    .card[hidden] { display: none; }
+
+    /* The small boxes under "Tools I use" */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tags li {
+      border: 2px solid #111;
+      padding: 4px 10px;
+      background: #f5f9fc;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 2px solid #111;
+      padding: 8px;
+      text-align: left;
+    }
+
+    footer { text-align: center; }
+  </style>
 </head>
 <body>
-    <h1>Introduction</h1>
-    <p>My name is Hasaan.</p>
+  <main>
 
-    <h2>My favourite sports</h2>
-    <p>I like playing cricket and a bit of football.</p>
+    <section class="center">
+      <h1>Hasaan Amer</h1>
+      <p>I write Java mods, Rust tools, shaders, and small editors that stay fast on older gear.</p>
+      <a class="btn" href="https://github.com/hasaanamerravid-source?tab=repositories" target="_blank" rel="noreferrer">GitHub</a>
+      <a class="btn" href="https://modrinth.com/user/HasaanAmerRavid" target="_blank" rel="noreferrer">Modrinth</a>
+      <a class="btn" href="https://www.curseforge.com/members/hasaanamerravid/projects" target="_blank" rel="noreferrer">CurseForge</a>
+    </section>
 
-    <h3>My tools</h3>
-    <p>I use the following everyday:</p>
-    <ol>
-        <li>FlintQode</li>
-        <li>Opencode</li>
-    </ol>
+    <section>
+      <h2>About</h2>
+      <p>Most of what I make starts because something felt slow or overbuilt. I spend my spare time on pure-Java Minecraft mods, GLSL shaders, a desktop editor, and small training runs.</p>
+      <ul>
+        <li><strong>Mods:</strong> Fabric and NeoForge repos kept apart so builds stay clean.</li>
+        <li><strong>Shaders and FPS:</strong> frame pacing, GLSL tweaks, and checking how drivers actually behave.</li>
+        <li><strong>Editors and scripts:</strong> small tools that open fast and don't get in the way.</li>
+      </ul>
+    </section>
 
-    <h3>My story</h3>
-    <p>I do HTML and CSS everyday, I like gardening and love to draw. My favourite subjects are Chemistry and Physics.
-    I eat kebabs quite happily 🥳️ . I love to look at the clock again and again for no reason ⏰️</p>
+    <section>
+      <h2>Stuff I built</h2>
 
-    <h1>My time spent on each project (main)</h1>
-    <table>
-        <tr>
-            <th>Name</th>
-            <th>Percentage of time spent</th>
-        </tr>
-        <tr>
-            <td>FlintQode</td>
-            <td>40 percent</td>
-        </tr>
-        <tr>
-            <td>Argon</td>
-            <td>50 percent</td>
-        </tr>
-        <tr>
-            <td>Others</td>
-            <td>10 percent</td>
-        </tr>
-    </table>
+      <div class="center">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="mods">Mods</button>
+        <button data-filter="tools">Tools</button>
+        <button data-filter="web">Models &amp; Web</button>
+      </div>
+      <br>
+
+      <div class="grid">
+        <div class="card" data-type="mods">
+          <h3>Argon (Java)</h3>
+          <p>Pure-Java FPS mod split into separate Fabric and NeoForge repos.</p>
+        </div>
+        <div class="card" data-type="mods">
+          <h3>HSN-Shaders &amp; Platinum-FPS (GLSL)</h3>
+          <p>Shader tests and modpack tweaks aimed at steadier frametimes.</p>
+        </div>
+        <div class="card" data-type="tools">
+          <h3>FlintQode (Editor)</h3>
+          <p>Desktop code editor I'm keeping light instead of turning into an IDE.</p>
+        </div>
+        <div class="card" data-type="web">
+          <h3>Local-GPT (PyTorch)</h3>
+          <p>GPT-style model trained from scratch locally just to see how far it goes.</p>
+        </div>
+        <div class="card" data-type="web">
+          <h3>Offline Bench Page (HTML/CSS)</h3>
+          <p>Sky-blue Argon benchmark page written offline with zero frameworks.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tools I use</h2>
+
+      <h3>Languages and graphics</h3>
+      <ul class="tags">
+        <li>Java</li><li>Rust</li><li>TypeScript</li><li>Python</li><li>GLSL</li><li>GDScript</li>
+      </ul>
+
+      <h3>Frameworks, modding and embedded</h3>
+      <ul class="tags">
+        <li>Fabric</li><li>NeoForge</li><li>Gradle</li><li>Tauri 2</li><li>Solid.js</li><li>CodeMirror 6</li>
+        <li>PyTorch</li><li>Godot</li><li>Blender</li><li>PlatformIO</li><li>MicroPython</li>
+      </ul>
+
+      <h3>Apps and OS</h3>
+      <ul class="tags">
+        <li>Debian 13</li><li>Windows</li><li>Git</li><li>IntelliJ IDEA</li><li>VS Code</li><li>Sublime Text</li><li>Obsidian</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What I test on</h2>
+      <table>
+        <tr><th>Setup</th><th>OS</th><th>Used for</th></tr>
+        <tr><td>Laptop</td><td>Debian 13 (GNOME)</td><td>Daily coding and builds</td></tr>
+        <tr><td>Spare Linux box</td><td>Debian 12 (GNOME)</td><td>Mesa OpenGL 4.6 and weak-GPU checks</td></tr>
+        <tr><td>Desktop</td><td>Windows (Quadro P600)</td><td>Shaders and FPS tests</td></tr>
+      </table>
+    </section>
+
+  </main>
+
+  <script>
+    // Get all the filter buttons and project cards
+    const buttons = document.querySelectorAll("button[data-filter]");
+    const cards = document.querySelectorAll(".card");
+
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        const filter = button.dataset.filter;
+
+        // Highlight only the button that was clicked
+        buttons.forEach(function (b) {
+          b.classList.remove("active");
+        });
+        button.classList.add("active");
+
+        // Hide the cards that don't match
+        cards.forEach(function (card) {
+          card.hidden = filter !== "all" && card.dataset.type !== filter;
+        });
+      });
+    });
+  </script>
 </body>
 </html>
